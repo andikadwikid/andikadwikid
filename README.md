@@ -1,31 +1,42 @@
-<!-- # Mabuhay! Welcome to my page! 👋 -->
-<!--<header>
-<img src='./github_banner.png' alt="banner"></img>
-</header> -->
+<!-- Ganti semua "USERNAME" dengan username GitHub kamu -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=andikadwikid&label=Profile%20views&color=0e75b6&style=flat" alt="andikadwikid" /> </p>
-<p>💻| Passionate coder <br> ☕| Coffee enthusiast <br> 🚀| Excited about the endless possibilities in tech. Turning lines of code into innovations.</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,50:777BB4,100:61DAFB&height=190&section=header&text=Hi,%20I'm%20Dwiki&fontSize=48&fontColor=ffffff&fontAlignY=36" alt="Hi, I'm Dwiki" />
 
-- 🌱 I’m currently learning **Go-lang**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00ADD8&center=true&vCenter=true&width=520&lines=Web+Developer+from+Jakarta;Go+%7C+PHP+%2F+Laravel+%7C+React;I+build+apps+that+solve+business+problems" alt="Web Developer: Go, PHP/Laravel, React" />
+</p>
 
+### About me
 
-<span>
+I'm a web developer based in Jakarta. I build business web applications end to end, mostly with **Laravel** and **React**, and I'm growing my backend skills in **Go**.
 
-![Github stats](https://github-readme-stats.vercel.app/api?username=andikadwikid&theme=github_dark&layout=compact)
+- 🔭 Working on: web apps with Laravel, Inertia and React
+- 🌱 Learning: Go (REST APIs, concurrency, testing)
+- 💬 Ask me about: PHP, Laravel, React
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andikadwikid&layout=compact&theme=github_dark)
+### Tech stack
 
-</span>
+<p>
+  <img src="https://skillicons.dev/icons?i=go,php,laravel,react,js,tailwind,mysql,postgres,docker,git&perline=10" alt="Go, PHP, Laravel, React, JavaScript, Tailwind, MySQL, PostgreSQL, Docker, Git" />
+</p>
 
-## Skills/Frameworks
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-474A8A?style=for-the-badge&logo=php&logoColor=white)
-![ExpressJs](https://img.shields.io/badge/ExpressJs-323330?style=for-the-badge&logo=express&logoColor=F7DF1E)
-![ReactJS](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Laravel](https://img.shields.io/badge/Laravel-323330?style=for-the-badge&logo=laravel&logoColor=red)
-![Html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
+### Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [project-one](https://github.com/andikadwikid/project-one) | The problem it solves, in one sentence | Go, PostgreSQL |
+| [project-two](https://github.com/andikadwikid/project-two) | The problem it solves, in one sentence | Laravel, React |
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andikadwikid/andikadwikid/output/snake-dark.svg" />
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/andikadwikid/andikadwikid/output/snake.svg" />
+</picture>
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andikadwikid)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andikadwikidarmawan@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,50:777BB4,100:61DAFB&height=100&section=footer" alt="" />
